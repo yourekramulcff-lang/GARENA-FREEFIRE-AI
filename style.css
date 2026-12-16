@@ -50,3 +50,50 @@ main {
     color: #cccccc;
     line-height: 1.6;
 }mm
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    margin-top: 25px;
+}
+
+.feature {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 14px;
+    padding: 22px 10px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.feature:hover {
+    border-color: #ff1738;
+    transform: translateY(-4px);
+}
+
+.feature h3 {
+    color: #ff1738;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.feature p {
+    color: #bbb;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+footer {
+    text-align: center;
+    padding: 30px 10px;
+    margin-top: 30px;
+    color: #888;
+    border-top: 1px solid #292929;
+    font-size: 12px;
+}
+
+@media (max-width: 400px) {
+    .features {
+        grid-template-columns: 1fr;
+    }
+}
