@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GARENA AI - Admin Panel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>GARENA AI</h1>
+    <p>ADMIN CONTROL PANEL</p>
+</header>
+
+<main>
+    <section class="welcome">
+        <h2>ADMIN LOGIN</h2>
+        <p>শুধুমাত্র অনুমোদিত Admin প্রবেশ করতে পারবে।</p>
+
+        <form id="adminLogin">
+            <input
+                type="email"
+                id="adminEmail"
+                placeholder="Admin Email"
+                required
+            >
+
+            <input
+                type="password"
+                id="adminPassword"
+                placeholder="Admin Password"
+                required
+            >
+
+            <button type="submit">LOGIN</button>
+            <p id="loginMessage"></p>
+        </form>
+    </section>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
