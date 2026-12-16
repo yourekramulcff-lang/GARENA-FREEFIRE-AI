@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050505;
+    color: white;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    background: #101010;
+    padding: 22px;
+    text-align: center;
+    border-bottom: 2px solid #e60023;
+}
+
+header h1 {
+    color: #ff1738;
+    font-size: 30px;
+    letter-spacing: 2px;
+}
+
+header p {
+    color: #aaa;
+    margin-top: 8px;
+}
+
+main {
+    padding: 25px;
+    text-align: center;
+}
+
+.welcome {
+    background: #111;
+    border: 1px solid #292929;
+    border-radius: 15px;
+    padding: 30px 15px;
+    margin-top: 25px;
+}
+
+.welcome h2 {
+    color: #ff1738;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    color: #ccc;
+    line-height: 1.6;
+}
