@@ -6,7 +6,7 @@
 
 body {
     background: #050505;
-    color: white;
+    color: #ffffff;
     font-family: Arial, sans-serif;
 }
 
@@ -24,7 +24,7 @@ header h1 {
 }
 
 header p {
-    color: #aaa;
+    color: #aaaaaa;
     margin-top: 8px;
 }
 
@@ -34,7 +34,7 @@ main {
 }
 
 .welcome {
-    background: #111;
+    background: #111111;
     border: 1px solid #292929;
     border-radius: 15px;
     padding: 30px 15px;
@@ -47,6 +47,6 @@ main {
 }
 
 .welcome p {
-    color: #ccc;
+    color: #cccccc;
     line-height: 1.6;
-}
+}mm
